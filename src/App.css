@@ -1,0 +1,99 @@
+
+/* Center everything */
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.heading {
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Turn text */
+h2 {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Board rows */
+.board {
+  display: flex;
+  justify-content: center;
+}
+
+/* Buttons (cells) */
+button {
+  width: 80px;
+  height: 80px;
+  margin: 5px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 2px solid #333;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #e0e0e0;
+}
+
+/* Winner text */
+.winnerName {
+  margin-top: 30px;
+  font-size: 24px;
+  color: green;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  font-size: 24px;
+  cursor: pointer;
+  background-color: white;
+  border: 2px solid #333;
+}
+
+button:hover {
+  background-color: #ddd;
+} */
